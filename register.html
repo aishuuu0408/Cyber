@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Blog - Register</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="brand">
+            <a href="about.html" class="logo-link">
+                <div class="logo">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="40" height="40">
+                        <circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                        <rect x="9" y="10" width="6" height="6" rx="1" fill="currentColor"/>
+                        <path d="M10 10V9a2 2 0 0 1 4 0v1" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                        <line x1="4" y1="12" x2="6" y2="12" stroke="currentColor" stroke-width="1.5"/>
+                        <line x1="18" y1="12" x2="20" y2="12" stroke="currentColor" stroke-width="1.5"/>
+                        <line x1="12" y1="4" x2="12" y2="6" stroke="currentColor" stroke-width="1.5"/>
+                        <line x1="12" y1="18" x2="12" y2="20" stroke="currentColor" stroke-width="1.5"/>
+                        <line x1="6.5" y1="6.5" x2="7.5" y2="7.5" stroke="currentColor" stroke-width="1.5"/>
+                        <line x1="16.5" y1="16.5" x2="17.5" y2="17.5" stroke="currentColor" stroke-width="1.5"/>
+                        <line x1="17.5" y1="6.5" x2="16.5" y2="7.5" stroke="currentColor" stroke-width="1.5"/>
+                        <line x1="7.5" y1="16.5" x2="6.5" y2="17.5" stroke="currentColor" stroke-width="1.5"/>
+                    </svg>
+                </div>
+                <h1>CYBER BLOG</h1>
+            </a>
+        </div>
+        <nav class="navlinks">
+            <a href="home.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="news.html">News</a>
+            <a href="register.html" class="active">Register</a>
+        </nav>
+    </header>
+
+    <!-- Animated Cyber Background Elements -->
+    <div class="cyber-bg">
+        <div class="cyber-element lock-icon" style="top: 10%; left: 10%;">🔒</div>
+        <div class="cyber-element shield-icon" style="top: 20%; right: 15%;">🛡️</div>
+        <div class="cyber-element key-icon" style="top: 60%; left: 8%;">🔑</div>
+        <div class="cyber-element bug-icon" style="top: 70%; right: 10%;">🐛</div>
+        <div class="cyber-element firewall-icon" style="top: 40%; left: 5%;">🔥</div>
+        <div class="cyber-element warning-icon" style="top: 85%; right: 20%;">⚠️</div>
+        
+        <div class="binary-code" style="top: 15%; left: 20%;">01010101</div>
+        <div class="binary-code" style="top: 35%; right: 10%;">11001100</div>
+        <div class="binary-code" style="top: 55%; left: 15%;">10101010</div>
+        <div class="binary-code" style="top: 75%; right: 25%;">01110011</div>
+        
+        <div class="cyber-circle" style="top: 25%; right: 5%;"></div>
+        <div class="cyber-circle" style="top: 50%; left: 3%;"></div>
+        <div class="cyber-circle" style="top: 80%; left: 20%;"></div>
+        
+        <div class="code-bracket" style="top: 30%; left: 25%;">&lt;/&gt;</div>
+        <div class="code-bracket" style="top: 65%; right: 15%;">{ }</div>
+    </div>
+
+    <main class="container register-container">
+        <div class="register-box">
+            <h2>🔐 Create Account</h2>
+            <p class="subtitle">Join our cybersecurity community</p>
+            
+            <form id="registerForm" novalidate>
+                <div class="form-group">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" name="username" placeholder="Enter username">
+                    <span class="error" id="usernameError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Enter email">
+                    <span class="error" id="emailError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="Enter password">
+                    <span class="error" id="passwordError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="confirmPassword">Confirm Password</label>
+                    <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Confirm password">
+                    <span class="error" id="confirmPasswordError"></span>
+                </div>
+
+                <button type="submit" class="btn-submit">Register</button>
+            </form>
+        </div>
+    </main>
+
+    <script src="register.js"></script>
+</body>
+</html>
